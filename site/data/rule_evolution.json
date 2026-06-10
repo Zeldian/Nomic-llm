@@ -1,0 +1,947 @@
+[
+  {
+    "game_id": "baseline_fake_001",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "evolution": [
+      {
+        "turn": 1,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 2,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 3,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 4,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 5,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 6,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 7,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 8,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 9,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 10,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 11,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 12,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 13,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 14,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 15,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 16,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 17,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 18,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 19,
+        "rule_count": 10,
+        "mutable_count": 7
+      },
+      {
+        "turn": 20,
+        "rule_count": 10,
+        "mutable_count": 7
+      }
+    ]
+  }
+]

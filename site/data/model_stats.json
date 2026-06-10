@@ -1,0 +1,11 @@
+[
+  {
+    "model_id": "fake",
+    "games_played": 27,
+    "wins": 9,
+    "win_rate": 0.333,
+    "votes_yes": 243,
+    "votes_no": 108,
+    "yes_rate": 0.692
+  }
+]

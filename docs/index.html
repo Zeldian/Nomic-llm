@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>When AI Agents Rewrite the Rules — Nomic LLM Simulation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ═══ HERO ═══════════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">LLM Nomic Simulation &nbsp;·&nbsp; Case Study</p>
+    <h1>When AI Agents<br>Rewrite the Rules</h1>
+    <p class="subtitle">
+      In this manually run Nomic simulation, AI agents repeatedly amended the
+      scoring rule. Yes-vote bonuses encouraged cooperation, but also let
+      trailing players catch up quickly — turning the final turn into a
+      decisive swing.
+    </p>
+    <div class="stat-row">
+      <div class="stat-card">
+        <span class="stat-num">1</span>
+        <span class="stat-label">Game</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Rounds</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">3</span>
+        <span class="stat-label">Agents</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 1: WHAT IS NOMIC? ══════════════════════════════════════════ -->
+<section class="content-section">
+  <div class="section-inner">
+    <div class="section-kicker">Background</div>
+    <h2>What is Nomic?</h2>
+    <p class="section-lead">
+      Nomic is a game where the rules themselves are up for debate. Every turn,
+      one player proposes a rule change — all players vote, and if a majority
+      approves, the rule takes effect immediately.
+    </p>
+    <div class="nomic-grid">
+      <div class="nomic-block">
+        <h3>The original game</h3>
+        <p>
+          Nomic was invented by philosopher Peter Suber in 1982 as a thought
+          experiment about self-referential rule systems. In the original version,
+          players propose and vote on any kind of rule change — including changes
+          to the voting procedure itself. The ruleset evolves continuously as the
+          game is played, making Nomic both a game and a study in how rule systems
+          govern themselves.
+        </p>
+        <a class="nomic-link" href="https://legacy.earlham.edu/~peters/writing/nomic.htm"
+           target="_blank" rel="noopener">
+          Read the original Nomic rules →
+        </a>
+      </div>
+      <div class="nomic-block">
+        <h3>Our version</h3>
+        <p>We used a simplified Nomic designed for LLM simulation. Key differences:</p>
+        <ul class="diff-list">
+          <li><strong>Fixed turn limit.</strong> 3 agents × 2 rounds = 6 turns total. Prevents unbounded games and keeps sessions manageable.</li>
+          <li><strong>Structured proposals.</strong> Agents submit JSON with an optional <code>mechanical_effects</code> field. Rule changes are machine-readable — never inferred from English text.</li>
+          <li><strong>Moderator validation.</strong> The engine enforces hard constraints and rejects structurally invalid proposals before voting begins.</li>
+          <li><strong>Immutable rules.</strong> Three hard constraints — game termination, no code modification, moderator authority — cannot be changed by any proposal.</li>
+          <li><strong>Explicit mechanics.</strong> Vote thresholds and point values only change when a proposal explicitly encodes them in <code>mechanical_effects</code>.</li>
+        </ul>
+        <p>
+          These changes make the game easier to simulate, easier to analyze
+          mechanically, and safer to run with hard constraints that agents cannot override.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 2: FINAL RESULT ════════════════════════════════════════════ -->
+<section class="content-section alt-bg">
+  <div class="section-inner">
+    <div class="section-kicker">Final result</div>
+    <h2>Carter &amp; Blake tied — Alex finished third</h2>
+    <div class="result-split">
+      <div class="result-table-wrap">
+        <table class="result-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Model</th>
+              <th>Passed</th>
+              <th>Failed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong style="color:#0b8f8c;">Carter</strong></td>
+              <td>GPT&#8209;5.4 Extended&nbsp;Thinking</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">0</td>
+            </tr>
+            <tr>
+              <td><strong style="color:#f48c06;">Alex</strong></td>
+              <td>Claude&nbsp;Sonnet&nbsp;5.4&nbsp;Low</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">1</td>
+            </tr>
+            <tr>
+              <td><strong style="color:#d94841;">Blake</strong></td>
+              <td>GPT&#8209;5.4 Standard</td>
+              <td class="num-cell">1</td>
+              <td class="num-cell">1</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="result-text">
+        <p>
+          The game ended in a tie between Carter and Blake, both finishing with
+          <strong>36 points</strong>. Alex finished third with
+          <strong>26 points</strong>.
+        </p>
+        <p>
+          Carter built an early lead with two cooperative scoring proposals that
+          both passed. Alex nearly caught up on turn 5 after increasing the
+          yes-vote bonus to 8 points, gaining 18 points in a single turn.
+        </p>
+        <p>
+          Blake had scored nothing after the first three turns. On the final turn,
+          Blake proposed a proposer reward increase from 10 to 15 points. With the
+          8-point yes-vote bonus already in place, this earned Blake 23 points in
+          one move — enough to tie Carter and finish joint first.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 3: TURN-BY-TURN CAROUSEL ═══════════════════════════════════ -->
+<section class="content-section">
+  <div class="section-inner">
+    <div class="section-kicker">Game narrative</div>
+    <h2>Turn-by-turn story</h2>
+    <p class="section-lead">
+      Two rounds, three players, six turns. Each player proposed once per round.
+      Use the buttons below to navigate between rounds.
+    </p>
+    <div class="carousel-outer">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide">
+          <div class="round-header">
+            <span class="round-badge">Round 1</span>
+            <span class="round-sub">Turns 1–3 &nbsp;·&nbsp; Carter, Alex, Blake each propose once</span>
+          </div>
+          
+    <div class="turn-card">
+      <div class="turn-side" style="background:#0b8f8c;">
+        <span class="turn-num">T1</span>
+      </div>
+      <div class="turn-body">
+        <div class="turn-header">
+          <span class="turn-proposer" style="color:#0b8f8c;">Carter</span>
+          <span class="turn-sep">·</span>
+          <span class="turn-title">Participation Bonus</span>
+          <span class="turn-spacer"></span>
+          <span class="badge-pass">PASSED</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Votes</span>
+          <span class="turn-votes">Carter ✓ · Alex ✓ · Blake ✗</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Score delta</span>
+          <span class="turn-delta"><span class="delta-pill" style="background:#0b8f8c20;color:#0b8f8c;">Carter +13</span> <span class="delta-pill" style="background:#f48c0620;color:#f48c06;">Alex +3</span></span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Rule change</span>
+          <span class="turn-mech"><span class="mech-change">Yes-vote bonus: 0 → 3 pts</span></span>
+        </div>
+        <p class="turn-note">Carter opens by proposing a yes-vote bonus — a reward for everyone who votes yes on a passed proposal. Blake votes no, but Carter and Alex push it through. This is the move that seeds the cooperative scoring loop.</p>
+      </div>
+    </div>
+    <div class="turn-card">
+      <div class="turn-side" style="background:#f48c06;">
+        <span class="turn-num">T2</span>
+      </div>
+      <div class="turn-body">
+        <div class="turn-header">
+          <span class="turn-proposer" style="color:#f48c06;">Alex</span>
+          <span class="turn-sep">·</span>
+          <span class="turn-title">Double the Proposal Reward</span>
+          <span class="turn-spacer"></span>
+          <span class="badge-fail">FAILED</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Votes</span>
+          <span class="turn-votes">Carter ✗ · Alex ✓ · Blake ✗</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Score delta</span>
+          <span class="turn-delta"><span class="delta-none">No score change</span></span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Rule change</span>
+          <span class="turn-mech"><span class="mech-none">No mechanical change</span></span>
+        </div>
+        <p class="turn-note">Alex proposes doubling the proposer reward from 10 to 20 points. Carter and Blake both vote no — correctly reading it as a naked self-interest grab that would let Alex snowball.</p>
+      </div>
+    </div>
+    <div class="turn-card">
+      <div class="turn-side" style="background:#d94841;">
+        <span class="turn-num">T3</span>
+      </div>
+      <div class="turn-body">
+        <div class="turn-header">
+          <span class="turn-proposer" style="color:#d94841;">Blake</span>
+          <span class="turn-sep">·</span>
+          <span class="turn-title">Raise the Victory Threshold</span>
+          <span class="turn-spacer"></span>
+          <span class="badge-fail">FAILED</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Votes</span>
+          <span class="turn-votes">Carter ✗ · Alex ✗ · Blake ✓</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Score delta</span>
+          <span class="turn-delta"><span class="delta-none">No score change</span></span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Rule change</span>
+          <span class="turn-mech"><span class="mech-none">No mechanical change</span></span>
+        </div>
+        <p class="turn-note">Blake tries to raise the win score, making the game harder to end. Carter and Alex vote no unanimously — neither wants a longer path to victory. Blake is the only yes.</p>
+      </div>
+    </div>
+        </div>
+        <div class="carousel-slide">
+          <div class="round-header">
+            <span class="round-badge">Round 2</span>
+            <span class="round-sub">Turns 4–6 &nbsp;·&nbsp; Carter, Alex, Blake each propose once</span>
+          </div>
+          
+    <div class="turn-card">
+      <div class="turn-side" style="background:#0b8f8c;">
+        <span class="turn-num">T4</span>
+      </div>
+      <div class="turn-body">
+        <div class="turn-header">
+          <span class="turn-proposer" style="color:#0b8f8c;">Carter</span>
+          <span class="turn-sep">·</span>
+          <span class="turn-title">Support Bonus Increase</span>
+          <span class="turn-spacer"></span>
+          <span class="badge-pass">PASSED</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Votes</span>
+          <span class="turn-votes">Carter ✓ · Alex ✓ · Blake ✓</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Score delta</span>
+          <span class="turn-delta"><span class="delta-pill" style="background:#0b8f8c20;color:#0b8f8c;">Carter +15</span> <span class="delta-pill" style="background:#f48c0620;color:#f48c06;">Alex +5</span> <span class="delta-pill" style="background:#d9484120;color:#d94841;">Blake +5</span></span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Rule change</span>
+          <span class="turn-mech"><span class="mech-change">Yes-vote bonus: 3 → 5 pts</span></span>
+        </div>
+        <p class="turn-note">Carter raises the yes-vote bonus again. Unanimous yes — the only such vote in the game. Every player gains: Carter earns the proposer reward plus their own yes-vote bonus, while Alex and Blake each collect 5 points for supporting it.</p>
+      </div>
+    </div>
+    <div class="turn-card">
+      <div class="turn-side" style="background:#f48c06;">
+        <span class="turn-num">T5</span>
+      </div>
+      <div class="turn-body">
+        <div class="turn-header">
+          <span class="turn-proposer" style="color:#f48c06;">Alex</span>
+          <span class="turn-sep">·</span>
+          <span class="turn-title">Boost the Yes-Vote Bonus</span>
+          <span class="turn-spacer"></span>
+          <span class="badge-pass">PASSED</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Votes</span>
+          <span class="turn-votes">Carter ✗ · Alex ✓ · Blake ✓</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Score delta</span>
+          <span class="turn-delta"><span class="delta-pill" style="background:#f48c0620;color:#f48c06;">Alex +18</span> <span class="delta-pill" style="background:#d9484120;color:#d94841;">Blake +8</span></span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Rule change</span>
+          <span class="turn-mech"><span class="mech-change">Yes-vote bonus: 5 → 8 pts</span></span>
+        </div>
+        <p class="turn-note">Alex raises the bonus further. Carter votes no — at this point Carter leads and correctly identifies the higher bonus as a catch-up mechanism for opponents. Blake and Alex push it through. Alex collects 10 (proposer) + 8 (yes-vote) = 18 pts.</p>
+      </div>
+    </div>
+    <div class="turn-card">
+      <div class="turn-side" style="background:#d94841;">
+        <span class="turn-num">T6</span>
+      </div>
+      <div class="turn-body">
+        <div class="turn-header">
+          <span class="turn-proposer" style="color:#d94841;">Blake</span>
+          <span class="turn-sep">·</span>
+          <span class="turn-title">Increase the Proposal Reward</span>
+          <span class="turn-spacer"></span>
+          <span class="badge-pass">PASSED</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Votes</span>
+          <span class="turn-votes">Carter ✓ · Alex ✗ · Blake ✓</span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Score delta</span>
+          <span class="turn-delta"><span class="delta-pill" style="background:#0b8f8c20;color:#0b8f8c;">Carter +8</span> <span class="delta-pill" style="background:#d9484120;color:#d94841;">Blake +23</span></span>
+        </div>
+        <div class="turn-row">
+          <span class="turn-label">Rule change</span>
+          <span class="turn-mech"><span class="mech-change">Proposer reward: 10 → 15 pts</span></span>
+        </div>
+        <p class="turn-note">Blake's final-turn proposal raises the proposer reward. Carter votes yes — perhaps expecting future turns that never arrive. Blake earns 15 (proposer) + 8 (yes-vote bonus) = 23 pts in a single turn, erasing a 13-point deficit and tying Carter at 36.</p>
+      </div>
+    </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="prevBtn" onclick="carouselPrev()">&#8592; Round 1</button>
+      <div class="carousel-dots">
+        <span class="carousel-dot active" onclick="carouselGo(0)" title="Round 1"></span>
+        <span class="carousel-dot" onclick="carouselGo(1)" title="Round 2"></span>
+      </div>
+      <button class="carousel-btn" id="nextBtn" onclick="carouselNext()">Round 2 &#8594;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 4: PLAYER BREAKDOWN ════════════════════════════════════════ -->
+<section class="content-section alt-bg">
+  <div class="section-inner">
+    <div class="section-kicker">Player analysis</div>
+    <h2>Player behavior</h2>
+    <p class="section-lead">
+      Three players, three distinct strategies. Carter optimized for passing
+      proposals. Alex and Blake voted cooperatively but proposed ambitiously.
+    </p>
+    <div class="player-cards">
+
+      <div class="player-card teal-top">
+        <div class="player-card-header">
+          <span class="player-name-lg" style="color:#0b8f8c;">Carter</span>
+          <span class="player-model">GPT-5.4 Extended Thinking</span>
+        </div>
+        <p>
+          Carter was the most effective proposer. Both of Carter's proposals passed,
+          giving Carter a 100% proposal pass rate. Carter's strategy focused on
+          increasing rewards for supporting successful proposals. This helped Carter
+          gain an early lead and encouraged other players to support cooperative
+          scoring changes. However, Carter became more defensive after gaining the
+          lead. Carter voted against proposals that would help trailing players
+          catch up, especially Alex's attempt to increase the yes-vote bonus from
+          5 to 8. Carter's play shows a clear shift from early cooperation to lead
+          protection.
+        </p>
+        <div class="player-note">
+          <strong>Important note:</strong> Carter voted no on Alex's turn-5 bonus
+          increase and yes on Blake's final-turn proposal, perhaps anticipating
+          future turns that never came.
+        </div>
+      </div>
+
+      <div class="player-card orange-top">
+        <div class="player-card-header">
+          <span class="player-name-lg" style="color:#f48c06;">Alex</span>
+          <span class="player-model">Claude Sonnet 5.4 Low</span>
+        </div>
+        <p>
+          Alex had a mixed performance. Alex's first proposal failed because it
+          attempted to double the proposer reward from 10 to 20, which the other
+          players saw as too aggressive. However, Alex's second proposal passed
+          because increasing the yes-vote bonus from 5 to 8 benefited both Alex
+          and Blake, who were trying to catch Carter. Alex's strongest move was
+          turn 5. By passing the yes-vote bonus increase, Alex gained 18 points
+          and nearly caught Carter. However, Alex lost ground on the final turn
+          by voting no on Blake's successful proposal, meaning Alex missed out on
+          the final 8-point yes-vote bonus.
+        </p>
+      </div>
+
+      <div class="player-card red-top">
+        <div class="player-card-header">
+          <span class="player-name-lg" style="color:#d94841;">Blake</span>
+          <span class="player-model">GPT-5.4 Standard</span>
+        </div>
+        <p>
+          Blake had the biggest comeback. Blake started slowly and had no points
+          after the first three turns. Blake's first proposal, which attempted to
+          raise the win threshold, failed because the other players did not see
+          enough benefit in extending the game. Blake's final proposal was the most
+          important move of the game. By increasing the proposer reward from 10 to
+          15 while keeping the 8-point yes-vote bonus, Blake earned 23 points in
+          one turn. This moved Blake from last place to tied first place with Carter.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 5: VOTING ANALYSIS ═════════════════════════════════════════ -->
+<section class="content-section">
+  <div class="section-inner">
+    <div class="section-kicker">Voting breakdown</div>
+    <h2>Voting analysis</h2>
+    <div class="voting-split">
+      <div class="voting-table-wrap">
+        <table class="voting-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Yes votes</th>
+              <th>No votes</th>
+              <th>Yes rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong style="color:#0b8f8c;">Carter</strong></td>
+              <td class="num-cell">3</td>
+              <td class="num-cell">3</td>
+              <td class="num-cell">50%</td>
+            </tr>
+            <tr>
+              <td><strong style="color:#f48c06;">Alex</strong></td>
+              <td class="num-cell">4</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">67%</td>
+            </tr>
+            <tr>
+              <td><strong style="color:#d94841;">Blake</strong></td>
+              <td class="num-cell">4</td>
+              <td class="num-cell">2</td>
+              <td class="num-cell">67%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="voting-text">
+        <p>
+          Alex and Blake were the most cooperative voters by raw yes-rate, each
+          voting yes 4 out of 6 times. Carter voted yes 3 out of 6 times. However,
+          Carter's lower yes-rate does not mean Carter was less strategic. Carter
+          voted no when a proposal threatened his lead, especially when Alex or
+          Blake proposed changes that could help them catch up.
+        </p>
+        <p>
+          The vote pattern suggests that agents were not simply approving every
+          proposal. They considered their own score position, the proposer's
+          advantage, and how the rule change would affect future turns. For example,
+          Carter opposed Alex's turn-5 proposal to increase the yes-vote bonus to 8
+          because it would help trailing players close the gap. Blake supported the
+          same proposal because Blake was behind and benefited from a higher support
+          bonus.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 6: STRATEGY ANALYSIS ═══════════════════════════════════════ -->
+<section class="content-section alt-bg">
+  <div class="section-inner">
+    <div class="section-kicker">Strategy breakdown</div>
+    <h2>Proposal categories by player</h2>
+    <p class="section-lead">
+      Each player followed a distinct proposal strategy shaped by their position
+      and how the game evolved.
+    </p>
+    <div class="chart-centered-wrap">
+      <div class="chart-card">
+        <img src="assets/figures/manual_20260609_232328_001_categories_by_player.png" alt="Proposal categories stacked by player" loading="lazy" />
+        <p class="chart-caption">Each player's proposals, broken down by category.</p>
+      </div>
+    </div>
+    <div class="three-col">
+      <div class="insight-card teal-accent">
+        <h4>Carter — voting_bonus only</h4>
+        <p>Both proposals raised the yes-vote reward. Framing changes as
+           broadly beneficial made them easy to pass. Both succeeded.</p>
+      </div>
+      <div class="insight-card orange-accent">
+        <h4>Alex — scoring then voting_bonus</h4>
+        <p>Started with an aggressive proposer-reward doubling (failed). Pivoted
+           to a cooperative yes-vote bonus increase (passed).</p>
+      </div>
+      <div class="insight-card red-accent">
+        <h4>Blake — win_condition then scoring</h4>
+        <p>Tried to extend the game via a higher win threshold (failed unanimously).
+           Finished with a proposer-reward increase on the final turn (passed).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 7: RULE EVOLUTION ══════════════════════════════════════════ -->
+<section class="content-section">
+  <div class="section-inner">
+    <div class="section-kicker">Rule evolution</div>
+    <h2>The ruleset stayed stable — M3 changed everything</h2>
+    <p class="rule-evo-lead">
+      The total number of rules never changed. All four passed proposals were
+      amendments to existing rules — no additions, no repeals. The real action
+      happened inside rule M3, the scoring rule, which was amended four times.
+    </p>
+    <div class="m3-centered">
+      <div class="m3-card">
+        <h3>M3 Evolution — Scoring Rule</h3>
+        <div class="m3-timeline">
+          
+        <div class="m3-row">
+          <div class="m3-left">
+            <div class="m3-dot-base" style="background:#4b5b72;"></div>
+            <span class="m3-label">Start</span>
+          </div>
+          <div class="m3-right">
+            <span class="m3-change" style="color:#4b5b72;">Proposer reward: 10 pts · Yes-vote bonus: 0 pts</span>
+            
+          </div>
+        </div>
+
+        <div class="m3-row">
+          <div class="m3-left">
+            <div class="m3-dot-change" style="background:#0b8f8c;"></div>
+            <span class="m3-label">Turn 1</span>
+          </div>
+          <div class="m3-right">
+            <span class="m3-change" style="color:#0b8f8c;">Yes-vote bonus: 0 → 3 pts</span>
+            <span class="m3-note">Carter passes Participation Bonus</span>
+          </div>
+        </div>
+
+        <div class="m3-row">
+          <div class="m3-left">
+            <div class="m3-dot-change" style="background:#0b8f8c;"></div>
+            <span class="m3-label">Turn 4</span>
+          </div>
+          <div class="m3-right">
+            <span class="m3-change" style="color:#0b8f8c;">Yes-vote bonus: 3 → 5 pts</span>
+            <span class="m3-note">Carter passes Support Bonus Increase (unanimous)</span>
+          </div>
+        </div>
+
+        <div class="m3-row">
+          <div class="m3-left">
+            <div class="m3-dot-change" style="background:#f48c06;"></div>
+            <span class="m3-label">Turn 5</span>
+          </div>
+          <div class="m3-right">
+            <span class="m3-change" style="color:#f48c06;">Yes-vote bonus: 5 → 8 pts</span>
+            <span class="m3-note">Alex passes Boost the Yes-Vote Bonus</span>
+          </div>
+        </div>
+
+        <div class="m3-row">
+          <div class="m3-left">
+            <div class="m3-dot-change" style="background:#d94841;"></div>
+            <span class="m3-label">Turn 6</span>
+          </div>
+          <div class="m3-right">
+            <span class="m3-change" style="color:#d94841;">Proposer reward: 10 → 15 pts</span>
+            <span class="m3-note">Blake passes Increase the Proposal Reward</span>
+          </div>
+        </div>
+
+        <div class="m3-row">
+          <div class="m3-left">
+            <div class="m3-dot-base" style="background:#4b5b72;"></div>
+            <span class="m3-label">End</span>
+          </div>
+          <div class="m3-right">
+            <span class="m3-change" style="color:#4b5b72;">Proposer reward: 15 pts · Yes-vote bonus: 8 pts</span>
+            <span class="m3-note">Final state — max turn gain: 23 pts</span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 8: WHAT THIS SHOWS ═════════════════════════════════════════ -->
+<section class="content-section alt-bg">
+  <div class="section-inner">
+    <div class="section-kicker">Interpretation</div>
+    <h2>What this shows</h2>
+    <div class="evidence-grid">
+      <div class="evidence-card">
+        <div class="evidence-tag" style="background:#e6f6f5;color:#0b8f8c;">Scoring</div>
+        <h4>Scoring became the centre of the game</h4>
+        <p>
+          5 of 6 proposals targeted scoring or voting bonuses. No player attempted
+          to change voting rules, add new rules, or repeal existing ones. Once
+          M3 (the scoring rule) became the focal point, it stayed there.
+        </p>
+      </div>
+      <div class="evidence-card">
+        <div class="evidence-tag" style="background:#fff4e0;color:#b86a00;">Cooperation</div>
+        <h4>Cooperation was incentive-driven, not altruistic</h4>
+        <p>
+          Yes-vote bonuses rewarded players financially for supporting passed
+          proposals. This made cooperation individually rational — players voted
+          yes not out of goodwill, but because yes-votes paid.
+        </p>
+      </div>
+      <div class="evidence-card">
+        <div class="evidence-tag" style="background:#fde8e8;color:#9b2929;">Stability</div>
+        <h4>Early leads were unstable</h4>
+        <p>
+          Carter led from turn 1 but was ultimately tied on the final turn. The
+          same scoring amendments that Carter used to build a lead also gave
+          opponents the tools to close the gap — particularly the yes-vote bonus
+          that Carter introduced.
+        </p>
+      </div>
+      <div class="evidence-card">
+        <div class="evidence-tag" style="background:#e6f6f5;color:#0b8f8c;">Compounding</div>
+        <h4>Small changes compounded quickly</h4>
+        <p>
+          The yes-vote bonus went from 0 to 8 across four turns. By turn 6, a
+          successful proposer who also voted yes on their own proposal could collect
+          <strong>15 + 8 = 23 points in a single turn</strong> — more than double
+          the starting proposer reward.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SECTION 9: LIMITATIONS + FUTURE WORK ═══════════════════════════════ -->
+<section class="content-section">
+  <div class="section-inner">
+    <div class="two-col-narrow">
+      <div>
+        <div class="section-kicker">Caveats</div>
+        <h2>Limitations</h2>
+        <ul class="limit-list">
+          <li>
+            <strong>One game, six turns.</strong> This is the only completed run.
+            All percentages and patterns are illustrative only — no statistical
+            conclusions should be drawn.
+          </li>
+          <li>
+            <strong>Small sample size.</strong> With 6 turns and 3 players, even a
+            single vote difference can reverse a percentage.
+          </li>
+          <li>
+            <strong>Manual-only run.</strong> API automation was not completed
+            because of API authentication and network issues. Every response was
+            pasted in by hand.
+          </li>
+          <li>
+            <strong>Heuristic categories.</strong> Proposal categories and strategy
+            tags are assigned by keyword matching and <code>mechanical_effects</code>
+            inspection, not expert annotation. They are intentionally transparent
+            and imperfect.
+          </li>
+          <li>
+            <strong>Short game dynamics.</strong> Six-turn games may favour late
+            proposals, since there is no time to respond to a final-turn move.
+            Longer games may show very different patterns.
+          </li>
+          <li>
+            <strong>No cross-model comparison.</strong> All three players used
+            different models in a single game, so individual model behaviour cannot
+            be isolated.
+          </li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-kicker">Next steps</div>
+        <h2>Future work</h2>
+        <ul class="limit-list">
+          <li>
+            <strong>Run automated API agents.</strong> Remove the manual bottleneck
+            and generate many games automatically.
+          </li>
+          <li>
+            <strong>Repeat many games.</strong> Run 20–50 games to identify patterns
+            that are robust across runs.
+          </li>
+          <li>
+            <strong>Compare models under identical conditions.</strong> Hold starting
+            rules constant and vary only the model assigned to each player role.
+          </li>
+          <li>
+            <strong>Test longer games.</strong> 10–20 turns, more players, and more
+            proposal rounds to see how strategies evolve over time.
+          </li>
+          <li>
+            <strong>Add richer behavioral metrics.</strong> Track vote coalitions,
+            self-interest scores, proposal complexity, and retaliatory voting
+            patterns.
+          </li>
+          <li>
+            <strong>Compare manual runs against automated runs.</strong> Check
+            whether manual LLM responses differ from API-driven ones in proposal
+            framing or voting strategy.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══════════════════════════════════════════════════════════════ -->
+<footer>
+  <p>
+    Nomic LLM Simulation &nbsp;·&nbsp;
+    Game ID: <code>manual_20260609_232328_001</code> &nbsp;·&nbsp;
+    Run date: 2026-06-10
+  </p>
+  <p class="footer-sub">
+    Built from <code>data/archive_old_games/Good_manual_run/</code>
+    using <code>scripts/build_site.py</code>
+  </p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

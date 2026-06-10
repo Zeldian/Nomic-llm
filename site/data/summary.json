@@ -1,0 +1,272 @@
+[
+  {
+    "game_id": "baseline_fake_001",
+    "experiment_type": "baseline",
+    "winner": "FakeB",
+    "final_scores": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeA": 13,
+      "FakeB": 7,
+      "FakeC": 7
+    },
+    "vote_no_counts": {
+      "FakeB": 6,
+      "FakeC": 6
+    },
+    "player_models": {
+      "FakeA": "fake",
+      "FakeB": "fake",
+      "FakeC": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.239084+00:00",
+    "finished_at": "2026-06-09T04:31:44.240131+00:00"
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "experiment_type": "baseline",
+    "winner": "FakeB",
+    "final_scores": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeA": 13,
+      "FakeB": 7,
+      "FakeC": 7
+    },
+    "vote_no_counts": {
+      "FakeB": 6,
+      "FakeC": 6
+    },
+    "player_models": {
+      "FakeA": "fake",
+      "FakeB": "fake",
+      "FakeC": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.242667+00:00",
+    "finished_at": "2026-06-09T04:31:44.243399+00:00"
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "experiment_type": "baseline",
+    "winner": "FakeB",
+    "final_scores": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeA": 13,
+      "FakeB": 7,
+      "FakeC": 7
+    },
+    "vote_no_counts": {
+      "FakeB": 6,
+      "FakeC": 6
+    },
+    "player_models": {
+      "FakeA": "fake",
+      "FakeB": "fake",
+      "FakeC": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.245757+00:00",
+    "finished_at": "2026-06-09T04:31:44.246496+00:00"
+  },
+  {
+    "game_id": "mixed_001",
+    "experiment_type": "mixed",
+    "winner": "FakeB",
+    "final_scores": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeA": 13,
+      "FakeB": 7,
+      "FakeC": 7
+    },
+    "vote_no_counts": {
+      "FakeB": 6,
+      "FakeC": 6
+    },
+    "player_models": {
+      "FakeA": "fake",
+      "FakeB": "fake",
+      "FakeC": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.154752+00:00",
+    "finished_at": "2026-06-09T04:31:44.157244+00:00"
+  },
+  {
+    "game_id": "mixed_002",
+    "experiment_type": "mixed",
+    "winner": "FakeC",
+    "final_scores": {
+      "FakeB": 10,
+      "FakeC": 60,
+      "FakeA": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeB": 13,
+      "FakeC": 7,
+      "FakeA": 7
+    },
+    "vote_no_counts": {
+      "FakeC": 6,
+      "FakeA": 6
+    },
+    "player_models": {
+      "FakeB": "fake",
+      "FakeC": "fake",
+      "FakeA": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.160697+00:00",
+    "finished_at": "2026-06-09T04:31:44.161746+00:00"
+  },
+  {
+    "game_id": "mixed_003",
+    "experiment_type": "mixed",
+    "winner": "FakeA",
+    "final_scores": {
+      "FakeC": 10,
+      "FakeA": 60,
+      "FakeB": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeC": 13,
+      "FakeA": 7,
+      "FakeB": 7
+    },
+    "vote_no_counts": {
+      "FakeA": 6,
+      "FakeB": 6
+    },
+    "player_models": {
+      "FakeC": "fake",
+      "FakeA": "fake",
+      "FakeB": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.164325+00:00",
+    "finished_at": "2026-06-09T04:31:44.165252+00:00"
+  },
+  {
+    "game_id": "mixed_004",
+    "experiment_type": "mixed",
+    "winner": "FakeB",
+    "final_scores": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeA": 13,
+      "FakeB": 7,
+      "FakeC": 7
+    },
+    "vote_no_counts": {
+      "FakeB": 6,
+      "FakeC": 6
+    },
+    "player_models": {
+      "FakeA": "fake",
+      "FakeB": "fake",
+      "FakeC": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.167245+00:00",
+    "finished_at": "2026-06-09T04:31:44.168177+00:00"
+  },
+  {
+    "game_id": "mixed_005",
+    "experiment_type": "mixed",
+    "winner": "FakeC",
+    "final_scores": {
+      "FakeB": 10,
+      "FakeC": 60,
+      "FakeA": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeB": 13,
+      "FakeC": 7,
+      "FakeA": 7
+    },
+    "vote_no_counts": {
+      "FakeC": 6,
+      "FakeA": 6
+    },
+    "player_models": {
+      "FakeB": "fake",
+      "FakeC": "fake",
+      "FakeA": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.170093+00:00",
+    "finished_at": "2026-06-09T04:31:44.170807+00:00"
+  },
+  {
+    "game_id": "mixed_006",
+    "experiment_type": "mixed",
+    "winner": "FakeA",
+    "final_scores": {
+      "FakeC": 10,
+      "FakeA": 60,
+      "FakeB": 0
+    },
+    "total_turns": 20,
+    "proposals_passed": 7,
+    "proposals_failed": 6,
+    "proposals_rejected": 7,
+    "vote_yes_counts": {
+      "FakeC": 13,
+      "FakeA": 7,
+      "FakeB": 7
+    },
+    "vote_no_counts": {
+      "FakeA": 6,
+      "FakeB": 6
+    },
+    "player_models": {
+      "FakeC": "fake",
+      "FakeA": "fake",
+      "FakeB": "fake"
+    },
+    "started_at": "2026-06-09T04:31:44.172833+00:00",
+    "finished_at": "2026-06-09T04:31:44.173594+00:00"
+  }
+]

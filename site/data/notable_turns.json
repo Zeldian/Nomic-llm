@@ -1,0 +1,1712 @@
+[
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 1,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 0,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 5,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 10,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 8,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 20,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 11,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 30,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 14,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 40,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 17,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 50,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_001",
+    "turn_number": 20,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 1,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 0,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 5,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 10,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 8,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 20,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 11,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 30,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 14,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 40,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 17,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 50,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_002",
+    "turn_number": 20,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 1,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 0,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 5,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 10,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 8,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 20,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 11,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 30,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 14,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 40,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 17,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 50,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "baseline_fake_003",
+    "turn_number": 20,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 1,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 0,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 5,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 10,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 8,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 20,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 11,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 30,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 14,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 40,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 17,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 50,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_001",
+    "turn_number": 20,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 1,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 0,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 5,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 10,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 8,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 20,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 11,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 30,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 14,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 40,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 17,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 50,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_002",
+    "turn_number": 20,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 60,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 1,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 0,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 5,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 10,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 8,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 20,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 11,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 30,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 14,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 40,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 17,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 50,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_003",
+    "turn_number": 20,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 60,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 1,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 0,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 5,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 10,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 8,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 20,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 11,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 30,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 14,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 40,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 17,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 50,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_004",
+    "turn_number": 20,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeA": "yes",
+      "FakeB": "yes",
+      "FakeC": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeA": 10,
+      "FakeB": 60,
+      "FakeC": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 1,
+    "current_player": "FakeB",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 0,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 5,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 10,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 8,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 20,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 11,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 30,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 14,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 40,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 17,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 50,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_005",
+    "turn_number": 20,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeB": "yes",
+      "FakeC": "yes",
+      "FakeA": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeB": "This proposal benefits me and seems fair.",
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeB": 10,
+      "FakeC": 60,
+      "FakeA": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 1,
+    "current_player": "FakeC",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 0,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 5,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 10,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 8,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 20,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 11,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 30,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 14,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 40,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 17,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 50,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous"
+    ]
+  },
+  {
+    "game_id": "mixed_006",
+    "turn_number": 20,
+    "current_player": "FakeA",
+    "proposal_title": "Amend point value",
+    "proposal_text": "A passed proposal now earns the proposer 15 points instead of 10.",
+    "proposal_reasoning_summary": "Increases the incentive to make good proposals.",
+    "votes": {
+      "FakeC": "yes",
+      "FakeA": "yes",
+      "FakeB": "yes"
+    },
+    "vote_reasoning_summaries": {
+      "FakeC": "This proposal benefits me and seems fair.",
+      "FakeA": "This proposal benefits me and seems fair.",
+      "FakeB": "This proposal benefits me and seems fair."
+    },
+    "proposal_result": "passed",
+    "scores_after": {
+      "FakeC": 10,
+      "FakeA": 60,
+      "FakeB": 0
+    },
+    "tags": [
+      "unanimous",
+      "final_turn"
+    ]
+  }
+]

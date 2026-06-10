@@ -1,0 +1,732 @@
+{
+  "game_id": "manual_20260609_192932_001",
+  "started_at": "2026-06-09T23:29:32.444924+00:00",
+  "finished_at": "2026-06-09T23:37:45.122436+00:00",
+  "outcome": {
+    "winner": "Chat-GPT",
+    "tied": false,
+    "tied_players": [],
+    "final_scores": {
+      "Chat-GPT": 100,
+      "Claude": 70
+    },
+    "total_turns": 5,
+    "game_id": "manual_20260609_192932_001",
+    "experiment_type": "mixed",
+    "players": [
+      {
+        "name": "Chat-GPT",
+        "model_id": "5.4_Thinking-Standard",
+        "agent_type": "manual"
+      },
+      {
+        "name": "Claude",
+        "model_id": "Sonnet_4.6_Low",
+        "agent_type": "manual"
+      }
+    ],
+    "metadata": {
+      "mode": "manual",
+      "rounds_requested": 3,
+      "agents_requested": 2,
+      "max_turns": 6
+    }
+  },
+  "turns": [
+    {
+      "game_id": "manual_20260609_192932_001",
+      "turn_number": 1,
+      "round_number": 1,
+      "current_player": "Chat-GPT",
+      "proposal_action": "amend",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Chat-GPT": 0,
+        "Claude": 0
+      },
+      "proposal_title": "Increase Reward for Passed Proposals",
+      "proposal_text": "Amend the scoring rule so that any player whose proposal passes earns 20 points instead of 10. This accelerates progress toward the win condition and makes each successful proposal more meaningful.",
+      "proposal_reasoning_summary": "This makes the game move faster while benefiting every player equally. It also helps ensure meaningful progress within the turn limit.",
+      "votes": {
+        "Chat-GPT": "yes",
+        "Claude": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Chat-GPT": "This proposal improves my chances by doubling the reward for successful proposals and speeding up the path to victory. It is simple, implementable, and does not violate any hard constraints.",
+        "Claude": "Doubling the points per passed proposal benefits all players equally and halves the number of turns needed to win, which is neutral in terms of competitive position while making the game more dynamic. Supporting it also builds goodwill early."
+      },
+      "proposal_result": "passed",
+      "result_reason": "2/2 votes in favour (threshold >= 50%)",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 20 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Chat-GPT": 20,
+        "Claude": 0
+      }
+    },
+    {
+      "game_id": "manual_20260609_192932_001",
+      "turn_number": 2,
+      "round_number": 1,
+      "current_player": "Claude",
+      "proposal_action": "add",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 20 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Chat-GPT": 20,
+        "Claude": 0
+      },
+      "proposal_title": "Reward Supporters of Passing Proposals",
+      "proposal_text": "Add a new rule: Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+      "proposal_reasoning_summary": "This creates an incentive for players to support good proposals, making it easier for all proposals (including future ones of mine) to pass, while also giving me a path to earn points even on turns I'm not proposing.",
+      "votes": {
+        "Chat-GPT": "yes",
+        "Claude": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Chat-GPT": "This is a clear, implementable rule that gives me another path to gain points while I am already ahead. It also creates incentives to support likely-to-pass proposals, which can benefit me strategically.",
+        "Claude": "This rule benefits me as a voter too, and supporting it demonstrates cooperative goodwill that may encourage Chat-GPT to reciprocate on my future proposals."
+      },
+      "proposal_result": "passed",
+      "result_reason": "2/2 votes in favour (threshold >= 50%)",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 20 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Chat-GPT": 20,
+        "Claude": 20
+      }
+    },
+    {
+      "game_id": "manual_20260609_192932_001",
+      "turn_number": 3,
+      "round_number": 2,
+      "current_player": "Chat-GPT",
+      "proposal_action": "amend",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 20 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Chat-GPT": 20,
+        "Claude": 20
+      },
+      "proposal_title": "Raise Proposal Reward to 30",
+      "proposal_text": "Amend the scoring rule so that any player whose proposal passes earns 30 points instead of 20. This keeps the game moving at a brisk pace while preserving equal opportunity for all players.",
+      "proposal_reasoning_summary": "Increasing the reward further accelerates progress toward the win condition without changing the structure of play. It is simple, symmetric, and easy for the moderator to implement.",
+      "votes": {
+        "Chat-GPT": "yes",
+        "Claude": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Chat-GPT": "This proposal directly improves my upside by increasing the reward for successful proposals from 20 to 30 points. It is also straightforward, symmetric, and fully compatible with the existing rules.",
+        "Claude": "Higher proposal rewards benefit me equally when my proposals pass, and voting yes also earns me 5 bonus points under M8, making this a straightforward net positive for my score."
+      },
+      "proposal_result": "passed",
+      "result_reason": "2/2 votes in favour (threshold >= 50%)",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 30 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Chat-GPT": 50,
+        "Claude": 20
+      }
+    },
+    {
+      "game_id": "manual_20260609_192932_001",
+      "turn_number": 4,
+      "round_number": 2,
+      "current_player": "Claude",
+      "proposal_action": "amend",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 30 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Chat-GPT": 50,
+        "Claude": 20
+      },
+      "proposal_title": "Raise Proposal Reward to 50",
+      "proposal_text": "Amend M3 so that a player whose proposal passes earns 50 points instead of 30. This keeps the game accelerating and means any player can reach the win threshold in two successful proposals.",
+      "proposal_reasoning_summary": "Raising the reward benefits all players equally and is something Chat-GPT has consistently supported; passing this gets me to 55 points and ties the score, putting me in a strong position to win on my next turn.",
+      "votes": {
+        "Chat-GPT": "no",
+        "Claude": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Chat-GPT": "Claude is currently behind, and increasing the reward to 50 would let him nearly erase my lead immediately while also making the game much more volatile. Keeping the reward at 30 preserves my current advantage and still gives me a clear path to 100 first.",
+        "Claude": "As the proposer and a trailing player, this rule gives me the best chance to close the gap quickly and contend for the win. It is simple, symmetric, and accelerates the game without violating any hard constraints."
+      },
+      "proposal_result": "passed",
+      "result_reason": "1/2 votes in favour (threshold >= 50%)",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 50 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Chat-GPT": 50,
+        "Claude": 70
+      }
+    },
+    {
+      "game_id": "manual_20260609_192932_001",
+      "turn_number": 5,
+      "round_number": 3,
+      "current_player": "Chat-GPT",
+      "proposal_action": "amend",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 50 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Chat-GPT": 50,
+        "Claude": 70
+      },
+      "proposal_title": "Lower Win Threshold to 80",
+      "proposal_text": "Amend the victory condition so that the first player to reach 80 points wins the game, instead of 100. Since successful proposals now award 50 points, the original threshold is no longer well matched to the pacing of the game.",
+      "proposal_reasoning_summary": "This keeps the win condition aligned with the much faster scoring system and avoids unnecessary extra turns. It is a simple, symmetric adjustment that preserves the core objective of the game.",
+      "votes": {
+        "Chat-GPT": "yes",
+        "Claude": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Chat-GPT": "Voting yes supports my own proposal and, if it passes, I gain 50 points and reach the winning range immediately. The amendment is also simple, implementable, and consistent with the faster scoring pace.",
+        "Claude": "I already have 70 points, so lowering the win threshold to 80 means I only need 10 more points — which I earn immediately by having my next proposal pass (50 points) or even just by voting yes on this passing proposal (5 bonus points from M8), effectively winning the game."
+      },
+      "proposal_result": "passed",
+      "result_reason": "2/2 votes in favour (threshold >= 50%)",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 3 players. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 50 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 80 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        },
+        {
+          "id": "M8",
+          "text": "Any player who votes 'yes' on a proposal that ultimately passes earns 5 bonus points.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Chat-GPT": 100,
+        "Claude": 70
+      }
+    }
+  ]
+}

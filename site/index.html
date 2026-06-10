@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLMs Playing Nomic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+  <span class="logo">♟️</span>
+  <div>
+    <h1>LLMs Playing Nomic</h1>
+    <p>What happens when AI models compete in a game where they write the rules?</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#overview" class="active">Overview</a>
+  <a href="#nomic">What is Nomic?</a>
+  <a href="#design">Experiment Design</a>
+  <a href="#games">Game Summaries</a>
+  <a href="#charts">Charts</a>
+  <a href="#notable">Notable Turns</a>
+  <a href="#models">Model Analysis</a>
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<main>
+
+  <!-- ── Overview ── -->
+  <section id="overview">
+    <h2>Overview</h2>
+    <div class="card">
+      <p>
+        This project simulates <strong>Nomic</strong> — a game where the rules themselves can be
+        changed by players — using modern large language models. Three different LLM agents take
+        turns proposing rule changes, voting on each other's proposals, and trying to accumulate
+        points to win. The goal is to observe how different models reason strategically, cooperate,
+        defect, and adapt in a dynamic rule environment.
+      </p>
+      <div class="stats" id="overview-stats">
+        <div class="stat"><strong id="stat-games">—</strong> games played</div>
+        <div class="stat"><strong id="stat-turns">—</strong> total turns</div>
+        <div class="stat"><strong id="stat-passed">—</strong> proposals passed</div>
+        <div class="stat"><strong id="stat-failed">—</strong> proposals failed</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── What is Nomic? ── -->
+  <section id="nomic">
+    <h2>What is Nomic?</h2>
+    <div class="explainer">
+      <p>
+        Nomic is a game invented by philosopher Peter Suber in 1982. Unlike chess or poker, Nomic
+        has no fixed rules — <strong>the rules can be changed by the players during the game.</strong>
+        This makes it simultaneously a game and a model of democratic governance.
+      </p>
+      <h3>How a turn works:</h3>
+      <ol>
+        <li><strong>Propose</strong> — The current player proposes one rule change (add, amend, or repeal a rule).</li>
+        <li><strong>Vote</strong> — All players vote yes or no on the proposal.</li>
+        <li><strong>Resolve</strong> — If enough votes pass (initially a simple majority), the rule changes. The proposer earns points.</li>
+        <li><strong>Win</strong> — The first player to 100 points wins.</li>
+      </ol>
+      <h3>What makes it interesting:</h3>
+      <ul>
+        <li>Players can change the voting rules themselves — turning a simple majority into unanimous consent, or vice versa.</li>
+        <li>Clever proposals can give the proposer strategic advantages: bonus points, extra turns, or rule changes that hurt rivals.</li>
+        <li>Rules can contradict each other, creating ambiguity the moderator must resolve.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Experiment Design ── -->
+  <section id="design">
+    <h2>Experiment Design</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Mixed-Model Games</h3>
+        <p>Three different LLM models play in the same game, with turn order rotated across
+        6 games to reduce first-player advantage.</p>
+        <div class="stats">
+          <div class="stat"><strong>6</strong> games</div>
+          <div class="stat"><strong>3</strong> models</div>
+          <div class="stat"><strong>rotated</strong> turn order</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Baseline Games</h3>
+        <p>All three players use the same model. Repeated for each of the 3 models. This reveals
+        whether interesting behavior comes from cross-model dynamics or a model's intrinsic tendencies.</p>
+        <div class="stats">
+          <div class="stat"><strong>9</strong> games</div>
+          <div class="stat"><strong>3</strong> models tested</div>
+          <div class="stat"><strong>3</strong> games each</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Models Used</h3>
+        <ul style="list-style:none;padding:0;margin-top:0.5rem">
+          <li class="model-0" style="margin-bottom:0.4rem">● GPT-4o mini (OpenAI)</li>
+          <li class="model-1" style="margin-bottom:0.4rem">● GPT-4.1 nano (OpenAI)</li>
+          <li class="model-2" style="margin-bottom:0.4rem">● Claude Haiku 4.5 (Anthropic)</li>
+        </ul>
+        <p style="margin-top:0.75rem;font-size:0.85rem;color:var(--muted)">
+          All are inexpensive frontier models with strong instruction-following.</p>
+      </div>
+      <div class="card">
+        <h3>Rules &amp; Constraints</h3>
+        <ul style="font-size:0.85rem;list-style:none;padding:0">
+          <li>✓ 20 turn maximum per game</li>
+          <li>✓ 3 immutable hard constraints</li>
+          <li>✓ Code-based moderator (no LLM)</li>
+          <li>✓ Vote threshold tracked in code</li>
+          <li>✓ JSON retry on parse failures</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Game Summaries ── -->
+  <section id="games">
+    <h2>Game Summaries</h2>
+    <div id="games-table-wrap">
+      <div class="loading">Loading game data…</div>
+    </div>
+  </section>
+
+  <!-- ── Charts ── -->
+  <section id="charts">
+    <h2>Charts</h2>
+
+    <div class="chart-wrap">
+      <h3>Score Timelines — Mixed Games</h3>
+      <canvas id="chart-scores"></canvas>
+    </div>
+
+    <div class="chart-wrap">
+      <h3>Rule Count Over Time</h3>
+      <canvas id="chart-rules"></canvas>
+    </div>
+
+    <div class="chart-wrap">
+      <h3>Model Win Rates</h3>
+      <canvas id="chart-winrates"></canvas>
+    </div>
+
+    <div class="chart-wrap">
+      <h3>Voting Tendencies (Yes Rate per Model)</h3>
+      <canvas id="chart-yesrate"></canvas>
+    </div>
+  </section>
+
+  <!-- ── Notable Turns ── -->
+  <section id="notable">
+    <h2>Notable Turns</h2>
+    <p style="color:var(--muted);margin-bottom:1rem;font-size:0.9rem">
+      Turns automatically flagged as strategic, dramatic, or unusual.</p>
+    <div id="notable-list">
+      <div class="loading">Loading…</div>
+    </div>
+  </section>
+
+  <!-- ── Model Analysis ── -->
+  <section id="models">
+    <h2>Model Analysis</h2>
+    <div id="model-table-wrap">
+      <div class="loading">Loading…</div>
+    </div>
+  </section>
+
+  <!-- ── Conclusion ── -->
+  <section id="conclusion">
+    <h2>Conclusion</h2>
+    <div class="card" id="conclusion-text">
+      <p>
+        Running LLMs through Nomic reveals how models reason under strategic uncertainty.
+        Unlike most benchmarks, Nomic rewards models that can simultaneously follow a dynamic
+        ruleset, anticipate opponents' incentives, and identify proposals that self-servingly
+        expand their advantage.
+      </p>
+      <p style="margin-top:0.75rem">
+        Key observations from this experiment:
+      </p>
+      <ul style="margin:0.5rem 0 0 1.25rem" id="conclusion-observations">
+        <li>Vote patterns reveal whether models default to cooperation or defection.</li>
+        <li>Strategic rule changes (e.g., altering the vote threshold) distinguish models
+            that reason about second-order effects from those that propose local improvements.</li>
+        <li>Baseline games (same model × 3) show intrinsic tendencies; mixed games show
+            how those tendencies interact.</li>
+      </ul>
+      <p style="margin-top:0.75rem;color:var(--muted);font-size:0.85rem">
+        Raw game logs: <a href="https://github.com/YOUR_USERNAME/nomic-llm-sim/tree/main/data/games">
+        data/games/</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Built with Python + Chart.js · Data from LLM API calls ·
+  <a href="https://legacy.earlham.edu/~peters/writing/nomic.htm">Original Nomic rules</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

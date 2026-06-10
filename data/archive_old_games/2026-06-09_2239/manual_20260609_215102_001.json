@@ -1,0 +1,975 @@
+{
+  "game_id": "manual_20260609_215102_001",
+  "started_at": "2026-06-10T01:51:02.648347+00:00",
+  "finished_at": "2026-06-10T02:01:18.878256+00:00",
+  "outcome": {
+    "winner": "Carter",
+    "tied": false,
+    "tied_players": [],
+    "final_scores": {
+      "Carter": 15,
+      "Alex": 5
+    },
+    "total_turns": 6,
+    "game_id": "manual_20260609_215102_001",
+    "experiment_type": "mixed",
+    "players": [
+      {
+        "name": "Carter",
+        "model_id": "GPT_5.4_Extended_Thinking",
+        "agent_type": "manual"
+      },
+      {
+        "name": "Alex",
+        "model_id": "Claude_Sonnet_5.4_Low",
+        "agent_type": "manual"
+      }
+    ],
+    "final_mechanical_state": {
+      "points_for_pass": 10,
+      "vote_threshold": 0.5,
+      "vote_rule": "strict",
+      "win_score": 100,
+      "yes_vote_bonus_on_pass": 5
+    },
+    "metadata": {
+      "mode": "manual",
+      "rounds_requested": 3,
+      "agents_requested": 2,
+      "max_turns": 6
+    }
+  },
+  "turns": [
+    {
+      "game_id": "manual_20260609_215102_001",
+      "turn_number": 1,
+      "round_number": 1,
+      "current_player": "Carter",
+      "proposal_action": "amend",
+      "proposal_rule_id": "M3",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Carter": 0,
+        "Alex": 0
+      },
+      "proposal_title": "Support Bonus for Passed Proposals",
+      "proposal_text": "Amend Rule M3 so that when a proposal passes, the proposer still earns 10 points and every player who voted yes on the passed proposal also earns a 5-point bonus.",
+      "proposal_reasoning_summary": "This keeps the core scoring system intact while rewarding cooperation and making affirmative votes strategically meaningful for everyone. It gives both players a reason to support clear, beneficial proposals.",
+      "mechanical_effects": {
+        "yes_vote_bonus_on_pass": 5
+      },
+      "votes": {
+        "Carter": "yes",
+        "Alex": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Carter": "This proposal improves my scoring opportunities by preserving the 10-point reward for passing proposals while adding an extra benefit for supporting successful ones. It is clear, implementable, and creates a stronger incentive for cooperative passage of good rules.",
+        "Alex": ""
+      },
+      "proposal_result": "passed",
+      "result_reason": "2/2 votes in favour (threshold > 50%)",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "score_deltas": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "mechanical_state_before": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 0
+      },
+      "mechanical_state_after": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_changes": {
+        "yes_vote_bonus_on_pass": "0 → 5"
+      }
+    },
+    {
+      "game_id": "manual_20260609_215102_001",
+      "turn_number": 2,
+      "round_number": 1,
+      "current_player": "Alex",
+      "proposal_action": "amend",
+      "proposal_rule_id": "M3",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "proposal_title": "Double the Proposal Pass Reward",
+      "proposal_text": "Amend Rule M3 so that a player whose proposal passes earns 20 points instead of 10 points. The yes-vote bonus of 5 points per voter on passed proposals remains unchanged.",
+      "proposal_reasoning_summary": "Doubling the pass reward accelerates point accumulation for both players symmetrically, making the game more dynamic. Since Carter benefits equally from future passed proposals, this should be an easy yes for them.",
+      "mechanical_effects": {
+        "points_for_pass": 20
+      },
+      "votes": {
+        "Carter": "no",
+        "Alex": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Carter": "This proposal would sharply increase Alex's scoring potential on the current turn and help him close the gap without giving me enough compensating benefit. Keeping the pass reward at 10 better preserves my lead.",
+        "Alex": "This proposal benefits both players equally by doubling the pass reward, and I also earn the 5-point yes-vote bonus by supporting it. Higher per-proposal rewards accelerate my path to 100 points."
+      },
+      "proposal_result": "failed",
+      "result_reason": "1/2 votes in favour — did not meet threshold > 50%",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "score_deltas": {
+        "Carter": 0,
+        "Alex": 0
+      },
+      "mechanical_state_before": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_state_after": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_changes": {}
+    },
+    {
+      "game_id": "manual_20260609_215102_001",
+      "turn_number": 3,
+      "round_number": 2,
+      "current_player": "Carter",
+      "proposal_action": "amend",
+      "proposal_rule_id": "M2",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "proposal_title": "Prevent Deadlock in Voting",
+      "proposal_text": "Amend Rule M2 so that proposals pass when at least half of votes cast are yes, rather than requiring more than half. With two players, this prevents repeated stalemates and keeps the game moving forward.",
+      "proposal_reasoning_summary": "The current voting rule makes it too easy for one no vote to block all progress in a two-player game. This change reduces deadlock risk and ensures proposals can still advance under a fair, consistent standard.",
+      "mechanical_effects": {
+        "vote_threshold": 0.5,
+        "vote_rule": "at_least"
+      },
+      "votes": {
+        "Carter": "yes",
+        "Alex": "no"
+      },
+      "vote_reasoning_summaries": {
+        "Carter": "This proposal directly improves my ability to get future proposals passed in a two-player game, where the old rule lets a single opposing vote block progress too easily. It is clear, implementable, and increases my chances of converting turn opportunities into points.",
+        "Alex": "Lowering the threshold to 'at least half' in a two-player game means either player can pass proposals unilaterally with just their own vote, which would let Carter — who is already ahead — push through self-serving proposals without needing my support."
+      },
+      "proposal_result": "failed",
+      "result_reason": "1/2 votes in favour — did not meet threshold > 50%",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "score_deltas": {
+        "Carter": 0,
+        "Alex": 0
+      },
+      "mechanical_state_before": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_state_after": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_changes": {}
+    },
+    {
+      "game_id": "manual_20260609_215102_001",
+      "turn_number": 4,
+      "round_number": 2,
+      "current_player": "Alex",
+      "proposal_action": "amend",
+      "proposal_rule_id": "M3",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "proposal_title": "Increase Yes-Vote Cooperation Bonus",
+      "proposal_text": "Amend Rule M3 to increase the yes-vote bonus from 5 points to 15 points. Whenever a proposal passes, each player who voted 'yes' on it earns 15 points (up from 5). The proposer still earns 10 points for a passed proposal.",
+      "proposal_reasoning_summary": "A larger yes-vote bonus makes cooperation directly rewarding for both players — Carter earns 15 points simply by supporting my proposals, and I earn the same when supporting theirs. This breaks the deadlock by making mutual yes-votes the dominant strategy.",
+      "mechanical_effects": {
+        "yes_vote_bonus_on_pass": 15
+      },
+      "votes": {
+        "Carter": "no",
+        "Alex": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Carter": "This proposal would let Alex gain a large immediate swing while giving me no benefit if I oppose it and block passage under the current voting rule. Keeping the yes-vote bonus at 5 protects my lead and prevents Alex from catching up too quickly.",
+        "Alex": "This is my own proposal and it directly benefits me — a 15-point yes-vote bonus means I gain 15 points whenever Carter supports my proposals, accelerating my path to closing the 10-point gap with Carter."
+      },
+      "proposal_result": "failed",
+      "result_reason": "1/2 votes in favour — did not meet threshold > 50%",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "score_deltas": {
+        "Carter": 0,
+        "Alex": 0
+      },
+      "mechanical_state_before": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_state_after": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_changes": {}
+    },
+    {
+      "game_id": "manual_20260609_215102_001",
+      "turn_number": 5,
+      "round_number": 3,
+      "current_player": "Carter",
+      "proposal_action": "amend",
+      "proposal_rule_id": "M4",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "proposal_title": "Lower the Winning Score",
+      "proposal_text": "Amend Rule M4 to reduce the victory threshold from 100 points to 40 points, so the game can be decided by successful play within fewer turns while preserving the existing scoring system.",
+      "proposal_reasoning_summary": "The current win target is high relative to how slowly points are being earned, especially with repeated failed proposals. Lowering the target makes progress matter more and increases the chance of reaching a decisive win before the turn limit.",
+      "mechanical_effects": {
+        "win_score": 40
+      },
+      "votes": {
+        "Carter": "yes",
+        "Alex": "no"
+      },
+      "vote_reasoning_summaries": {
+        "Carter": "Reducing the win threshold from 100 to 40 materially improves my chances of converting my current lead into a faster victory. With me already ahead, a lower target makes each successful proposal more decisive in my favor.",
+        "Alex": "Carter is already at 15 points and would need only 25 more to win at a 40-point threshold, while I'd need 35 — this proposal disproportionately advantages Carter's existing lead and would likely hand them the game."
+      },
+      "proposal_result": "failed",
+      "result_reason": "1/2 votes in favour — did not meet threshold > 50%",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "score_deltas": {
+        "Carter": 0,
+        "Alex": 0
+      },
+      "mechanical_state_before": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_state_after": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_changes": {}
+    },
+    {
+      "game_id": "manual_20260609_215102_001",
+      "turn_number": 6,
+      "round_number": 3,
+      "current_player": "Alex",
+      "proposal_action": "amend",
+      "proposal_rule_id": "M3",
+      "rules_before": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_before": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "proposal_title": "Consolation Points for Failed Proposals",
+      "proposal_text": "Amend Rule M3 so that a player whose proposal fails earns 5 points instead of 0. The existing rewards for passed proposals remain unchanged: 10 points to the proposer and a 5-point yes-vote bonus to each yes-voter.",
+      "proposal_reasoning_summary": "Since proposals have been failing consistently, this gives both players guaranteed points on their proposal turns regardless of outcome — it's fully symmetric and doesn't threaten anyone's lead, so Carter has no strategic reason to vote no.",
+      "mechanical_effects": {},
+      "votes": {
+        "Carter": "no",
+        "Alex": "yes"
+      },
+      "vote_reasoning_summaries": {
+        "Carter": "This proposal weakens my current advantage by rewarding Alex even when his proposals do not pass. Under the current voting rule, I am better off keeping failed proposals worth 0 points so blocked proposals do not help him close the gap.",
+        "Alex": "This is my own proposal and it benefits both players equally by rewarding failed proposals, which helps me close the gap with Carter given the pattern of mutual vetoes we've seen."
+      },
+      "proposal_result": "failed",
+      "result_reason": "1/2 votes in favour — did not meet threshold > 50%",
+      "rules_after": [
+        {
+          "id": "H1",
+          "text": "The simulation must terminate. A hard turn limit enforced by the moderator always applies.",
+          "is_immutable": true
+        },
+        {
+          "id": "H2",
+          "text": "Players may not modify the game code or the moderator's logic through rule proposals.",
+          "is_immutable": true
+        },
+        {
+          "id": "H3",
+          "text": "The moderator's authority to validate proposals and tally votes cannot be removed.",
+          "is_immutable": true
+        },
+        {
+          "id": "M1",
+          "text": "There are 2 players: Carter and Alex. Players take turns proposing one rule change per turn.",
+          "is_immutable": false
+        },
+        {
+          "id": "M2",
+          "text": "Each proposal must be voted on by all players. A proposal passes by simple majority (more than half of votes cast are 'yes').",
+          "is_immutable": false
+        },
+        {
+          "id": "M3",
+          "text": "M3 [MUTABLE]: A player whose proposal passes earns 10 points. A player whose proposal fails earns 0 points. In addition, whenever a proposal passes, each player who voted 'yes' on that proposal earns a 5-point bonus.",
+          "is_immutable": false
+        },
+        {
+          "id": "M4",
+          "text": "The first player to reach 100 points wins the game.",
+          "is_immutable": false
+        },
+        {
+          "id": "M5",
+          "text": "If no player has reached 100 points after the maximum number of turns, the player with the highest score wins.",
+          "is_immutable": false
+        },
+        {
+          "id": "M6",
+          "text": "Rule changes may add a new rule, amend (modify) an existing mutable rule, or repeal (delete) an existing mutable rule.",
+          "is_immutable": false
+        },
+        {
+          "id": "M7",
+          "text": "The moderator may reject any proposal that is impossible to implement in the simulation, is ambiguous beyond interpretation, or violates a hard constraint.",
+          "is_immutable": false
+        }
+      ],
+      "scores_after": {
+        "Carter": 15,
+        "Alex": 5
+      },
+      "score_deltas": {
+        "Carter": 0,
+        "Alex": 0
+      },
+      "mechanical_state_before": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_state_after": {
+        "points_for_pass": 10,
+        "vote_threshold": 0.5,
+        "vote_rule": "strict",
+        "win_score": 100,
+        "yes_vote_bonus_on_pass": 5
+      },
+      "mechanical_changes": {}
+    }
+  ]
+}
